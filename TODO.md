@@ -34,6 +34,7 @@
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (unreadable): zinvolt.com, zinvolt.nl and zinvolt.de answer 403 (anti-bot, not bypassed), so no logo, no brand rules and no trademark holder could be read; notice written with "their respective owner". Trademark notice added.
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-zinvolt:0.1.0`), as
   for the sibling integrations; the Release workflow owns them from now on

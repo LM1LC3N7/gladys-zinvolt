@@ -83,3 +83,5 @@ sent again as new ones.
   the device, with no solar)? Its sign has not been checked on a real
   battery yet: please report it. With solar, a positive socket power while
   the battery charges is normal (see above).
+
+Zinvolt and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

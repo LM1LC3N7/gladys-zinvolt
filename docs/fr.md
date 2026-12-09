@@ -93,3 +93,5 @@ dernières valeurs en direct ne sont jamais renvoyées comme nouvelles.
   encore été vérifié sur une vraie batterie : merci de le signaler. Avec du
   solaire, une puissance à la prise positive pendant que la batterie charge
   est normale (voir plus haut).
+
+Zinvolt et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.
